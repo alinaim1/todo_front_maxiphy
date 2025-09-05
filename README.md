@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Maxiphy ToDo List
 
-## Getting Started
+A full-featured ToDo List web application built with **Next.js**, **TypeScript**, and **Tailwind CSS**.  
+Designed for productivity, user experience, and modern best practices.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **User Authentication:** Register, login, profile management, password update, and account deletion.
+- **JWT Security:** All API requests are authenticated using JWT tokens.
+- **ToDo CRUD:** Create, edit, delete, and mark tasks as complete/incomplete.
+- **Priority & Due Date:** Tasks have priority (Low/Medium/High) and due date fields.
+- **Smart Sorting:** Incomplete tasks always show first, then sorted by date and priority.
+- **Filtering & Pagination:** Filter todos by title, description, priority, status, and date. Paginate results.
+- **Responsive UI:** Mobile-friendly, clean design with cards, modals, and floating buttons.
+- **Modern UX:** Friendly modal for add/edit, grouped todos by date, color-coded priorities, and overdue highlighting.
+- **Customizable:** Easily extendable for more features.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Getting Started
 
-## Learn More
+1. **Clone the repo:**
+   ```bash
+   git clone https://github.com/yourusername/maxiphy-todo.git
+   cd maxiphy-todo
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Install dependencies:**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Set up environment variables:**
+   - Copy `.env.example` to `.env.local` and set your backend API URL:
+     ```
+     NEXT_PUBLIC_SERVER_URL=http://localhost:3000
+     ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Add your logo:**
+   - Place your logo image in the `public/` folder (e.g. `public/logo.png`).
 
-## Deploy on Vercel
+5. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+6. **Open in browser:**
+   - Visit [http://localhost:3000](http://localhost:3000)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🛠️ Project Structure
+
+- `src/app/page.tsx` — Main ToDo list page (CRUD, filter, pagination)
+- `src/app/auth/profile/page.tsx` — User profile management
+- `src/app/components/TodoItem.tsx` — Card component for each todo
+- `src/app/components/TodoList.tsx` — List and grouping logic
+- `src/actions/todo.ts` — API actions for todos
+- `src/actions/auth.ts` — API actions for authentication
+- `public/` — Static assets (logo, images)
+- `src/app/globals.css` — Global and custom styles
+
+---
+
+
+
+## 💡 Why Maxiphy ToDo?
+
+- **Real-world features:** JWT, validation, error handling, sorting, filtering, pagination.
+- **Modern stack:** Next.js App Router, React hooks, Tailwind CSS, TypeScript.
+- **Clean code:** Modular, readable, and easy to extend.
+- **Great UX:** Friendly modals, floating buttons, grouped cards, color-coded priorities.
+
+---
+
+## 📄 How to Use
+
+- **Register/Login:** Create an account and log in.
+- **Add Task:** Click "Add Task" (top center) to create a new todo.
+- **Edit/Delete:** Use the edit and delete icons on each card.
+- **Mark Complete:** Click "Mark Complete" to finish a task (cannot be unchecked).
+- **Filter/Paginate:** Switch to "Filtered/Paginated" view for advanced filtering and pagination.
+- **Profile:** Edit your name/password or delete your account from the profile page.
+
+---
+
+## 📬 Contact
+
+For questions or feedback, reach out at [aliiiinaaiim@gmail.com](mailto:aliiiinaaiim@gmail.com).
+
+---
+
+## 🏆 About Me
+
+I built this project to demonstrate my skills in full-stack web development, modern React, and UI/UX best practices.  
+I am passionate about building scalable, maintainable, and user-friendly applications.
+
+---
+
+**Thank you for reviewing my project!**

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "tailwindcss/preflight";
+@import "tailwindcss/components";
+@tailwind utilities;
+
+.todo-item {
+  @apply flex items-center gap-4 p-2 border-b border-gray-200;
+}
+.todo-item.completed .todo-title {
+  @apply line-through text-gray-400;
+}
+.todo-title {
+  @apply flex-1 text-lg font-medium;
+}
+.delete-btn {
+  @apply text-red-500 hover:text-red-700 px-2 py-1 rounded transition;
+}
+.todo-list {
+  @apply w-full max-w-xl mx-auto mt-6;
+}
+.todo-input {
+  @apply border border-gray-300 rounded px-3 py-2 w-full focus:outline-none focus:border-blue-500;
+}
+.todo-btn {
+  @apply bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition;
+}
+.navbar {
+  @apply flex items-center justify-between px-6 py-4 bg-white shadow mb-8;
+}
+.navbar-logo {
+  @apply text-2xl font-bold text-blue-600;
+}
+.navbar-links a {
+  @apply text-blue-600 font-medium mx-4 hover:underline;
+}
+.layout {
+  @apply flex flex-col min-h-screen;
+}
+.main-content {
+  @apply flex-1 p-6;
+}
+.priority-badge {
+  @apply px-2 py-1 rounded text-white text-xs font-bold;
+}
